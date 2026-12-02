@@ -1,0 +1,26 @@
+# Geheimnisse (Panel-Schlüssel, WLAN-Daten liegen nur im NVS des Panels)
+.panel-key
+secrets.h
+.env
+.env.*
+*.key
+*.pem
+
+# PlatformIO / Build
+.pio/
+.vscode/
+*.bin
+*.elf
+
+# Flash-Dumps der Originalfirmware
+backup/
+
+# Python (pio/esptool-venv)
+.venv/
+__pycache__/
+*.pyc
+
+# Daten, Logs, Backups
+*.db
+*.log
+*.bak*
